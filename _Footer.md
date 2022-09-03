@@ -1,4 +1,4 @@
-Já teve problemas ao marcar uma consulta médica ? Já ficou entediado de tanto esperar na sala de espera ?
+Já teve problemas ao marcar uma consulta médica? Já ficou entediado de tanto esperar na sala de espera?
 
 A InterMED tem a solução !!!
 
@@ -6,4 +6,4 @@ Criada para **agilizar** a sua vida, a InterMED conta com diversas parcerias par
 Deixe todos os processos conosco ! Com a InterMED você só precisa fornecer seus documentos e um período de disponibilidade para consulta que nós a marcamos.
 
 
-                                                  "Criada para agilizar, a IneterMED veio para te ajudar !!!"
+                                                  "Criada para agilizar, a InterMED veio para te ajudar!!!"
