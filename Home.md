@@ -6,4 +6,4 @@ Criada para **agilizar** a sua vida, a InterMED conta com diversas parcerias par
 Deixe todos os processos conosco ! Com a InterMED você só precisa fornecer seus documentos e um período de disponibilidade para consulta que nós a marcamos. 
 
 
-<center>Criada para agilizar, a InterMED veio para te ajudar!!!</center>
+Criada para agilizar, a InterMED veio para te ajudar!!!
