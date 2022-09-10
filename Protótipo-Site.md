@@ -1,2 +1,5 @@
-<img src= https://github.com/LuanaTonieti/InterMED/blob/main/App/Tela_Inicial_App.png/>
-<img src= https://github.com/LuanaTonieti/InterMED/blob/main/App/Tela_Inicial_App.png/>
+<img src= https://github.com/LuanaTonieti/InterMED/blob/main/Site/Tela_Inicial_Site.png/>
+<img src= https://github.com/LuanaTonieti/InterMED/blob/main/Site/Solicitacao_de_Consulta_Site.png/>
+<img src= https://github.com/LuanaTonieti/InterMED/blob/main/Site/Confirmacao_de_Consulta_Site.png/>
+<img src= https://github.com/LuanaTonieti/InterMED/blob/main/Site/Recebimento_de_Exames_Site.png/>
+<img src= https://github.com/LuanaTonieti/InterMED/blob/main/Site/Pagamentos_Site.png/>
