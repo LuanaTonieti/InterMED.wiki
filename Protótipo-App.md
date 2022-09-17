@@ -1,3 +1,5 @@
+# **Feito por Luana Watanabe Tonieti**
+
 <img src= https://github.com/LuanaTonieti/InterMED/blob/main/App/Tela_Inicial_App.png/>
 <img src= https://github.com/LuanaTonieti/InterMED/blob/main/App/Perfil_App.png/>
 <img src= https://github.com/LuanaTonieti/InterMED/blob/main/App/Agendar_Consulta_App.png/>
