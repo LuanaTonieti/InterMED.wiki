@@ -37,4 +37,4 @@ Cliente  | Sistema
 **Fluxo de Exceção:**
 Cliente  | Sistema
 --------- | ------
-|5.1) O cliente não solicita a consulta. | 5.1) O sistema aguarda 10 minutos, cancela a operação e retorna ao passo 2.
+|5.1) O cliente não solicita a consulta. | 6.1) O sistema aguarda 10 minutos, cancela a operação e retorna ao passo 2.
