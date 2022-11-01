@@ -2,7 +2,7 @@
 
 ***
 
-**Caso de Uso 6:**
+**Caso de Uso 5:**
 Caso de Uso:  | Confirmar disponibilidade
 --------- | ------
 Ator: | Atendente de Hospital e Atendente de Laboratório
