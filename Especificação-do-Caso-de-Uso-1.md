@@ -17,7 +17,7 @@ Pós-condições: | O sistema busca opções de consulta com base nos requisitos
 Cliente  | Sistema
 --------- | ------
 |1) O cliente escolhe a opção de agendar consulta. | 2) O sistema solicita a data limite, localização e a especialidade do médico.
-|3) O cliente informa a data limite, localização e a especialidade do médico. | 4) O sistema verifica os dados e inicia a busca por opções de consulta.
+|3) O cliente informa a data limite, localização e a especialidade do médico e escolhe a opção solicitar. | 4) O sistema verifica os dados e inicia a busca por opções de consulta.
 || 5) O sistema apresenta as opções de consulta.
 
 
